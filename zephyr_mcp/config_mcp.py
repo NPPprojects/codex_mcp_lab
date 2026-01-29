@@ -1,0 +1,37 @@
+from pathlib import Path
+
+MCP_BASE_DIR = Path("~/.firmware_mcp").expanduser()
+MCP_LOG_DIR = MCP_BASE_DIR / "logs"
+STATE_PATH = MCP_BASE_DIR / "mcp_picocom_state.json"
+STATE_LOCK_PATH = MCP_BASE_DIR / "mcp_picocom_state.lock"
+LOG_PATH = MCP_BASE_DIR / "mcp_picocom.log"
+PID_PATH = MCP_BASE_DIR / "mcp_picocom.pid"
+LAUNCH_SCRIPT_PATH = MCP_BASE_DIR / "mcp_picocom_launch.sh"
+REQUIRED_BINARIES = ("hyprctl", "alacritty", "picocom", "script")
+WEST_STATE_PATH = MCP_BASE_DIR / "mcp_west_state.json"
+WEST_STATE_LOCK_PATH = MCP_BASE_DIR / "mcp_west_state.lock"
+WEST_BUILD_LOG_PATH = MCP_BASE_DIR / "mcp_west_build.log"
+WEST_BUILD_PID_PATH = MCP_BASE_DIR / "mcp_west_build.pid"
+WEST_BUILD_EXIT_PATH = MCP_BASE_DIR / "mcp_west_build_exit.txt"
+WEST_BUILD_LAUNCH_SCRIPT_PATH = MCP_BASE_DIR / "mcp_west_build_launch.sh"
+WEST_BUILD_RUN_SCRIPT_PATH = MCP_BASE_DIR / "mcp_west_build_run.sh"
+WEST_LOG_DIR = MCP_LOG_DIR
+WEST_BUILD_LATEST_PATH = WEST_LOG_DIR / "west-build-latest.log"
+WEST_FLASH_LOG_PATH = MCP_BASE_DIR / "mcp_west_flash.log"
+WEST_FLASH_PID_PATH = MCP_BASE_DIR / "mcp_west_flash.pid"
+WEST_FLASH_EXIT_PATH = MCP_BASE_DIR / "mcp_west_flash_exit.txt"
+WEST_FLASH_LAUNCH_SCRIPT_PATH = MCP_BASE_DIR / "mcp_west_flash_launch.sh"
+WEST_FLASH_RUN_SCRIPT_PATH = MCP_BASE_DIR / "mcp_west_flash_run.sh"
+WEST_FLASH_LATEST_PATH = WEST_LOG_DIR / "west-flash-latest.log"
+ZEPHYR_PROJECT_PATH = Path("~/zephyrproject").expanduser()
+ZEPHYR_VENV_ACTIVATE = ZEPHYR_PROJECT_PATH / ".venv/bin/activate"
+ZEPHYR_WEST_BIN = ZEPHYR_PROJECT_PATH / ".venv/bin/west"
+ZEPHYR_APP_PATH = Path("/home/neepo/PhantomTech/esp-prototyping/zephyr/jf_firmware")
+WEST_BOARD = "nrf52dk/nrf52832"
+WEST_EXTRA_CONF = "overlay-bt.conf"
+PICOCOM_DEVICE_PATH = "/dev/ttyUSB0"
+SHELL_PATH = "/bin/sh"
+PROC_STAT_TEMPLATE = "/proc/{pid}/stat"
+WEST_BUILD_TERMINAL_PERSIST = True
+WEST_FLASH_TERMINAL_PERSIST = True
+DEFAULT_LOG_MAX_BYTES = 2 * 1024 * 1024
